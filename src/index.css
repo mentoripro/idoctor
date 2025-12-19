@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-medical-50 text-slate-900 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-glass rounded-2xl;
+  }
+
+  .medical-btn-primary {
+    @apply bg-medical-600 hover:bg-medical-700 text-white font-medium py-3 px-8 rounded-full transition-all duration-300 shadow-lg shadow-medical-600/20 hover:scale-105 active:scale-95;
+  }
+
+  .medical-btn-secondary {
+    @apply bg-white hover:bg-medical-50 text-medical-700 font-medium py-3 px-8 rounded-full transition-all duration-300 border border-medical-100 shadow-soft hover:scale-105 active:scale-95;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-slate-900 mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-medical-600 font-semibold uppercase tracking-wider text-sm mb-2;
+  }
+}
+
+/* Custom animations */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
