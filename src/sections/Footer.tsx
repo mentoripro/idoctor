@@ -43,7 +43,7 @@ export const Footer = () => {
 
                 <div className="pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-400">
                     <p>© {new Date().getFullYear()} I-Doctor Medical Clinic. Все права защищены.</p>
-                    <p>Developer: <a href="https://aibek.web.dev" target="_blank" rel="noopener noreferrer" className="text-medical-600 font-medium hover:underline">Aibek.dev</a></p>
+                    <p>Разработчик: <a href="https://aibek-32f39.web.app/" target="_blank" rel="noopener noreferrer" className="text-medical-600 font-medium hover:underline">Aibek.dev</a></p>
                 </div>
             </div>
         </footer>
